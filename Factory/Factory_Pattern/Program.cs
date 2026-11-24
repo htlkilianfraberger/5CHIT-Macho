@@ -1,8 +1,12 @@
 namespace Factory_Pattern;
 
 using Factory_Pattern.Factories;
-//Autor: Kilian Fraberger
-// Factory Method Pattern mit SmartLight und RGBSmartLight von Shelly und Loxone
+// Autor: Kilian Fraberger
+// Das Factory Method Pattern ermöglicht es, Objekte zu erstellen, ohne die konkrete Klasse
+// direkt angeben zu müssen. Die Factory entscheidet, welches Objekt erzeugt wird.
+// In diesem Beispiel können SmartLight und RGBSmartLight von Shelly oder Loxone
+// erstellt werden. Durch Austauschen der Factory kann der Hersteller gewechselt
+// werden, ohne den restlichen Code ändern zu müssen.
 public class Program
 {
     public static void Main()

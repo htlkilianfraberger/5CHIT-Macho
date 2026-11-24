@@ -1,0 +1,161 @@
+@page "/"
+@rendermode InteractiveServer
+@using Freizeitplaner.Services
+@inject Neo4jService Neo4j
+
+<PageTitle>Routenplaner Österreich</PageTitle>
+
+<main class="planner">
+    <header class="hero">
+        <div class="hero-icon">⌖</div>
+        <div class="hero-text">
+            <span class="eyebrow">NEO4J ROUTENPLANER</span>
+            <h1>Route durch Österreich finden</h1>
+            <p>Wähle Start und Ziel aus der Datenbank.</p>
+        </div>
+        <span class="status"><i></i> Neo4j</span>
+    </header>
+
+    @if (!string.IsNullOrEmpty(fehler))
+    {
+        <div class="alert">@fehler</div>
+    }
+
+    @if (laden)
+    {
+        <section class="panel loading">Orte werden aus Neo4j geladen ...</section>
+    }
+    else
+    {
+        <section class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Route planen</h2>
+                    <p>@orte.Count Orte stehen zur Auswahl.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <label class="field">
+                    <span>Startort</span>
+                    <select @bind="startId">
+                        <option value="">Startort auswählen</option>
+                        @foreach (var ort in orte)
+                        {
+                            <option value="@ort.Id">@ort.Name</option>
+                        }
+                    </select>
+                </label>
+
+                <div class="arrow">→</div>
+
+                <label class="field">
+                    <span>Zielort</span>
+                    <select @bind="zielId">
+                        <option value="">Zielort auswählen</option>
+                        @foreach (var ort in orte)
+                        {
+                            <option value="@ort.Id">@ort.Name</option>
+                        }
+                    </select>
+                </label>
+            </div>
+
+            <button class="primary" @onclick="RouteSuchen" disabled="@KannNichtSuchen">
+                @(busy ? "Route wird berechnet ..." : "Route berechnen")
+            </button>
+
+            @if (routeGesucht)
+            {
+                @if (route is null)
+                {
+                    <div class="alert">Zwischen diesen Orten wurde keine Verbindung gefunden.</div>
+                }
+                else
+                {
+                    <div class="result">
+                        <div class="result-heading">
+                            <div>
+                                <span class="eyebrow">ERGEBNIS</span>
+                                <h2>Deine Route</h2>
+                            </div>
+                            <div class="summary">
+                                <div>
+                                    <strong>@route.Verbindungen</strong>
+                                    <span>Verbindungen</span>
+                                </div>
+                                <div>
+                                    <strong>@route.DistanzKm.ToString("F1") km</strong>
+                                    <span>Luftlinie</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ol class="timeline">
+                            @foreach (var ort in route.Orte)
+                            {
+                                <li>@ort</li>
+                            }
+                        </ol>
+
+                        <p class="hint">
+                            Die Route minimiert die Anzahl der Verbindungen.
+                            Die Entfernung ist keine reale Fahrstrecke.
+                        </p>
+                    </div>
+                }
+            }
+        </section>
+    }
+</main>
+
+@code {
+    private List<Ort> orte = [];
+    private Route? route;
+    private string startId = "";
+    private string zielId = "";
+    private string? fehler;
+    private bool laden = true;
+    private bool busy;
+    private bool routeGesucht;
+
+    private bool KannNichtSuchen =>
+        busy || string.IsNullOrEmpty(startId) || string.IsNullOrEmpty(zielId);
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            orte = await Neo4j.GetOrte();
+        }
+        catch (Exception ex)
+        {
+            fehler = $"Neo4j-Fehler: {ex.Message}";
+        }
+        finally
+        {
+            laden = false;
+        }
+    }
+
+    private async Task RouteSuchen()
+    {
+        busy = true;
+        routeGesucht = false;
+        fehler = null;
+
+        try
+        {
+            route = await Neo4j.GetRoute(startId, zielId);
+            routeGesucht = true;
+        }
+        catch (Exception ex)
+        {
+            fehler = $"Neo4j-Fehler: {ex.Message}";
+        }
+        finally
+        {
+            busy = false;
+        }
+    }
+}

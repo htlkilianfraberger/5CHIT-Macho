@@ -1,0 +1,14 @@
+#blazor-error-ui[b-3y4m0afz33] {
+    display: none;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 0.75rem 1.25rem;
+    background: #fff3cd;
+    box-shadow: 0 -1px 2px #0003;
+}
+
+#blazor-error-ui .reload[b-3y4m0afz33] {
+    margin-left: 1rem;
+}

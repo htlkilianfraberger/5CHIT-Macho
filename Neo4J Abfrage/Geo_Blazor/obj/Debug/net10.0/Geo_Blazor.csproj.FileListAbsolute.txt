@@ -1,0 +1,107 @@
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\appsettings.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.exe
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.deps.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Geo_Blazor.pdb
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Debug\net10.0\Neo4j.Driver.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.csproj.AssemblyReference.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.AssemblyInfoInputs.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.AssemblyInfo.cs
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.csproj.CoreCompileInputs.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.sourcelink.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\scopedcss\Components\Pages\home.razor.rz.scp.css
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\scopedcss\bundle\Geo_Blazor.styles.css
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\scopedcss\projectbundle\Geo_Blazor.bundle.scp.css
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\pkdpl8kf89-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\p3p5tzrlzt-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\917bodcc7v-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\k832u4o77d-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\jy8e5owtr2-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\m1saqei9fw-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\wthz8osc0n-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\6ewygpn019-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\hzakc89ggw-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\jcu0glkltl-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\4p952sfeqk-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\xq3hetsq6b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\4zthfoejud-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\xyrrso9e8c-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\ljgn415o6z-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\agwcoeoltr-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\amgm3hu8mo-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\8nvtun7gyt-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\f34t9pr75o-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\cgff4akd1x-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\zjqkujs6zg-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\bjlkvafxq2-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vdid20b9ho-{0}-keugtjm085-keugtjm085.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\pcqehevc7s-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vptidjzy85-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\8cyp6b5x4w-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\01wvorr813-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\1kyi9fj70z-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\esq9lo02vu-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\flbe36kpx4-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\80bu44jr4q-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\krxpu1oob7-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\3dodbgg14j-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vikr6cnc4d-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\lny8uxn73a-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\ys0kr6j64m-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\nakxrs0lky-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\cloirqkpb1-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\fnbj3tqroe-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\pyhtmg05ij-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\b2yayhg2bo-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\wekeu2877i-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\1e16g2nkeq-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\068hsaibdu-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\zvi8rn5sr3-{0}-abdmv1u4y3-abdmv1u4y3.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\nti0hrfoes-{0}-whefm3rrpu-whefm3rrpu.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vjq7psrxtg-{0}-kyitu4x8cy-kyitu4x8cy.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.csproj.Up2Date
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\refint\Geo_Blazor.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.pdb
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\Geo_Blazor.genruntimeconfig.cache
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\ref\Geo_Blazor.dll
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\appsettings.Development.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\appsettings.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.exe
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.deps.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.dll
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_build_5a2097806e8d459191463e5ec719660b\Geo_Blazor.pdb
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\appsettings.Development.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\appsettings.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.exe
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.deps.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.dll
+C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.pdb
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\dw5eo7qq3v-{0}-nej70rwf86-nej70rwf86.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\q1c4iilzvm-{0}-99cris4tl5-99cris4tl5.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\bizdym2wzb-{0}-99cris4tl5-99cris4tl5.gz
