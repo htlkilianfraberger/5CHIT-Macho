@@ -9,6 +9,29 @@ html, body {
     box-sizing: border-box;
 }
 
+/* Leaflet must keep its map tiles at their native size and position. */
+.leaflet-container {
+    overflow: hidden;
+    background: #dbeafe;
+    font: inherit;
+}
+
+.leaflet-container img.leaflet-tile,
+.leaflet-container .leaflet-marker-icon,
+.leaflet-container .leaflet-marker-shadow {
+    max-width: none !important;
+}
+
+.leaflet-tile-pane,
+.leaflet-overlay-pane,
+.leaflet-shadow-pane,
+.leaflet-marker-pane,
+.leaflet-tooltip-pane,
+.leaflet-popup-pane {
+    position: absolute;
+    inset: 0;
+}
+
 a, .btn-link {
     color: #006bb7;
 }

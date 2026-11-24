@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Neo4J Abfrage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0bca96d5c26caaf54f0244a55c4cbac3ba7a43f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c9c64269d25ac16d6ee0e42269181f2b083db06")]
 [assembly: System.Reflection.AssemblyProductAttribute("Neo4J Abfrage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Neo4J Abfrage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -102,6 +102,17 @@ C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.deps.json
 C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.runtimeconfig.json
 C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.dll
 C:\Users\kilia\AppData\Local\Temp\Geo_Blazor_design_test\Geo_Blazor.pdb
-C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\dw5eo7qq3v-{0}-nej70rwf86-nej70rwf86.gz
-C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\q1c4iilzvm-{0}-99cris4tl5-99cris4tl5.gz
-C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\bizdym2wzb-{0}-99cris4tl5-99cris4tl5.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\dw5eo7qq3v-{0}-1fd4s5goqg-1fd4s5goqg.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\appsettings.Development.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\appsettings.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.exe
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.deps.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Geo_Blazor.pdb
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Neo4j.Driver.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vhy2luz8dj-{0}-bnszucy2hx-bnszucy2hx.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\q1c4iilzvm-{0}-14flem0bl0-14flem0bl0.gz
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\bizdym2wzb-{0}-14flem0bl0-14flem0bl0.gz

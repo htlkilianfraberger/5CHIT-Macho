@@ -97,7 +97,7 @@ async Task KuerzesterWeg()
         MATCH (a:Ort {name: $start})
         MATCH (b:Ort {name: $ziel})
         MATCH p = shortestPath(
-            (a)-[:VERBUNDEN_MIT*]-(b)
+            (a)-[:VERBUNDEN_MIT|FREIZEITTIPP_IN*]-(b)
         )
         RETURN
             [n IN nodes(p) | n.name] AS route,
@@ -231,7 +231,7 @@ async Task DirekteVerbindungen()
 
     const string cypher = """
         MATCH (a:Ort {name: $ort})
-              -[r:VERBUNDEN_MIT]-
+              -[r:VERBUNDEN_MIT|FREIZEITTIPP_IN]-
               (b:Ort)
         RETURN
             b.name AS ziel,
@@ -265,7 +265,7 @@ async Task NetzwerkPruefen()
         MATCH (ziel:Ort)
         WHERE ziel <> start
         OPTIONAL MATCH p = shortestPath(
-            (start)-[:VERBUNDEN_MIT*]-(ziel)
+            (start)-[:VERBUNDEN_MIT|FREIZEITTIPP_IN*]-(ziel)
         )
         WITH ziel, p
         WHERE p IS NULL

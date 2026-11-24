@@ -1,7 +1,9 @@
 @page "/"
 @rendermode InteractiveServer
 @using Freizeitplaner.Services
+@using Microsoft.JSInterop
 @inject Neo4jService Neo4j
+@inject IJSRuntime JS
 
 <PageTitle>Routenplaner Österreich</PageTitle>
 
@@ -32,6 +34,16 @@
                 <div>
                     <h2>Route planen</h2>
                     <p>@orte.Count Orte stehen zur Auswahl.</p>
+                </div>
+            </div>
+
+            <div class="map-shell">
+                <div id="orte-map" class="places-map" style="height: min(52vw, 480px); min-height: 320px;"
+                     aria-label="Karte mit den Orten"></div>
+                <div class="map-legend">
+                    <span><i class="legend-line city"></i> Städte</span>
+                    <span><i class="legend-line leisure"></i> Freizeittipp → Stadt</span>
+                    <span><i class="legend-line"></i> berechnete Route</span>
                 </div>
             </div>
 
@@ -94,12 +106,12 @@
                         <ol class="timeline">
                             @foreach (var ort in route.Orte)
                             {
-                                <li>@ort</li>
+                                <li>@ort.Name</li>
                             }
                         </ol>
 
                         <p class="hint">
-                            Die Route minimiert die Anzahl der Verbindungen.
+                            Die Route minimiert die gesamte Luftlinien-Entfernung.
                             Die Entfernung ist keine reale Fahrstrecke.
                         </p>
                     </div>
@@ -111,6 +123,7 @@
 
 @code {
     private List<Ort> orte = [];
+    private List<Verbindung> verbindungen = [];
     private Route? route;
     private string startId = "";
     private string zielId = "";
@@ -127,6 +140,7 @@
         try
         {
             orte = await Neo4j.GetOrte();
+            verbindungen = await Neo4j.GetVerbindungen();
         }
         catch (Exception ex)
         {
@@ -135,6 +149,14 @@
         finally
         {
             laden = false;
+        }
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (!laden)
+        {
+            await JS.InvokeVoidAsync("geoMap.render", "orte-map", orte, verbindungen, route?.Orte ?? []);
         }
     }
 

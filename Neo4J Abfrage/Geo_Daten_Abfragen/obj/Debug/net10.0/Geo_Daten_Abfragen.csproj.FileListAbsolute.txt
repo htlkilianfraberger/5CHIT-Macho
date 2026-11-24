@@ -16,3 +16,9 @@ C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\obj\Debug\net
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\obj\Debug\net10.0\Geo_Daten_Abfragen.pdb
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\obj\Debug\net10.0\Geo_Daten_Abfragen.genruntimeconfig.cache
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\obj\Debug\net10.0\ref\Geo_Daten_Abfragen.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Geo_Daten_Abfragen.exe
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Geo_Daten_Abfragen.deps.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Geo_Daten_Abfragen.runtimeconfig.json
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Geo_Daten_Abfragen.dll
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Geo_Daten_Abfragen.pdb
+C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Daten_Abfragen\bin\Verify\Neo4j.Driver.dll
