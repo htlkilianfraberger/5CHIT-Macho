@@ -2,7 +2,7 @@ namespace Factory_Pattern;
 
 using Factory_Pattern.Factories;
 // Autor: Kilian Fraberger
-// Das Factory Method Pattern ermöglicht es, Objekte zu erstellen, ohne die konkrete Klasse
+// Das Abstract Factory Pattern ermöglicht es, Objekte zu erstellen, ohne die konkrete Klasse
 // direkt angeben zu müssen. Die Factory entscheidet, welches Objekt erzeugt wird.
 // In diesem Beispiel können SmartLight und RGBSmartLight von Shelly oder Loxone
 // erstellt werden. Durch Austauschen der Factory kann der Hersteller gewechselt

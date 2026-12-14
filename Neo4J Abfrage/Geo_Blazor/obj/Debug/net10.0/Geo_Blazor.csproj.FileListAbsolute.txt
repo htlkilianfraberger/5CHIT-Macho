@@ -116,3 +116,27 @@ C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\bin\Verify\Neo4j.Driv
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\vhy2luz8dj-{0}-bnszucy2hx-bnszucy2hx.gz
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\q1c4iilzvm-{0}-14flem0bl0-14flem0bl0.gz
 C:\Users\kilia\Github\5CHIT-Macho\Neo4J Abfrage\Geo_Blazor\obj\Debug\net10.0\compressed\bizdym2wzb-{0}-14flem0bl0-14flem0bl0.gz
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\appsettings.Development.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\appsettings.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.deps.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.dll
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build\Geo_Blazor.pdb
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\appsettings.Development.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\appsettings.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.deps.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.dll
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final\Geo_Blazor.pdb
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\appsettings.Development.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\appsettings.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.staticwebassets.runtime.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.staticwebassets.endpoints.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.deps.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.runtimeconfig.json
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.dll
+C:\Users\kilia\Documents\Codex\2026-12-01\dijkstra-2\work\build-final2\Geo_Blazor.pdb

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Geo_Blazor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c9c64269d25ac16d6ee0e42269181f2b083db06")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99edf4ed529d18f750c5e86f31003410febcca8d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Geo_Blazor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Geo_Blazor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
